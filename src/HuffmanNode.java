@@ -7,8 +7,8 @@ public class HuffmanNode implements Comparable<HuffmanNode> {
 
     /**
      * Constructor for leaf nodes
-     * @param character
-     * @param frequency
+     * @param character store character
+     * @param frequency store frequency of character
      */
     public HuffmanNode(char character, int frequency) {
         this.character = character;
@@ -19,9 +19,9 @@ public class HuffmanNode implements Comparable<HuffmanNode> {
 
     /**
      * Constructor for internal nodes
-     * @param frequency
-     * @param left
-     * @param right
+     * @param frequency store character
+     * @param left store left Node
+     * @param right store Right Node
      */
     public HuffmanNode(int frequency, HuffmanNode left, HuffmanNode right) {
         this.character = '\0';
